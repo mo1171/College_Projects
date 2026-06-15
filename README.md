@@ -1,2 +1,2 @@
 # College_Projects
-Here where I save all the things I'm proud of while my college life
+A collection of the projects, achievements, and work I'm most proud of throughout my college journey.
